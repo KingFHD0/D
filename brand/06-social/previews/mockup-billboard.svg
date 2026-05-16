@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="NURA billboard mockup">
+  <title>NURA billboard mockup, urban architectural scene</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#3A3F4D"/>
+      <stop offset="60%" stop-color="#1A1C26"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </linearGradient>
+    <radialGradient id="onyx-board" cx="20%" cy="15%" r="100%">
+      <stop offset="0%"  stop-color="#1A1C26"/>
+      <stop offset="60%" stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#06070A"/>
+    </radialGradient>
+    <linearGradient id="prism-bb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="35%"  stop-color="#3E6CF0"/>
+      <stop offset="70%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+    <linearGradient id="prism-glow-bb" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%"  stop-color="#3E6CF0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3E6CF0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4FE6D3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="600" fill="url(#sky)"/>
+  <!-- Distant building silhouettes -->
+  <rect x="0"    y="420" width="200" height="180" fill="#0F1117"/>
+  <rect x="220"  y="380" width="160" height="220" fill="#0A0A0B"/>
+  <rect x="400"  y="450" width="100" height="150" fill="#0F1117"/>
+  <rect x="1200" y="400" width="180" height="200" fill="#0A0A0B"/>
+  <rect x="1400" y="430" width="200" height="170" fill="#0F1117"/>
+  <!-- Lit windows -->
+  <g fill="#F0B27A" opacity="0.4">
+    <rect x="240"  y="430" width="6" height="12"/>
+    <rect x="260"  y="460" width="6" height="12"/>
+    <rect x="280"  y="490" width="6" height="12"/>
+    <rect x="1240" y="450" width="6" height="12"/>
+    <rect x="1260" y="470" width="6" height="12"/>
+    <rect x="1300" y="430" width="6" height="12"/>
+  </g>
+
+  <!-- Plaza ground -->
+  <rect y="600" width="1600" height="300" fill="#06070A"/>
+  <!-- Reflection band -->
+  <rect y="600" width="1600" height="60" fill="#1A1C26" opacity="0.5"/>
+
+  <!-- The billboard, center -->
+  <g transform="translate(540, 80)">
+    <!-- Frame -->
+    <rect x="-8" y="-8" width="536" height="496" rx="8" fill="#1A1C26"/>
+    <!-- Surface -->
+    <rect width="520" height="480" rx="4" fill="url(#onyx-board)"/>
+    <!-- Top label -->
+    <text x="30" y="60" font-family="'JetBrains Mono','SF Mono',monospace" font-size="14" fill="#9AA0AB" letter-spacing="3" font-weight="500">COHORT 04  /  OPEN</text>
+    <rect x="30" y="78" width="60" height="2" fill="url(#prism-bb)"/>
+    <!-- Mini gateway aperture -->
+    <g transform="translate(180, 115)">
+      <rect x="0" y="0" width="160" height="8" rx="4" fill="#F4F2EE"/>
+      <rect x="0"  y="24" width="28" height="220" fill="#F4F2EE"/>
+      <rect x="132" y="24" width="28" height="220" fill="#F4F2EE"/>
+      <polygon points="0,24 28,24 160,244 132,244" fill="url(#prism-bb)"/>
+      <rect x="28" y="24" width="104" height="220" fill="url(#prism-glow-bb)"/>
+    </g>
+    <!-- Headline at base -->
+    <text x="30" y="430" font-family="'Inter Display','Sohne',system-ui,sans-serif" font-size="44" font-weight="600" fill="#F4F2EE" letter-spacing="-1.5">Applied intelligence.</text>
+    <text x="30" y="464" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="400" fill="#9AA0AB">Twelve weeks. One discipline. Begins July 18.</text>
+  </g>
+
+  <!-- Billboard reflection on the wet plaza -->
+  <g transform="translate(540, 565)" opacity="0.18">
+    <rect width="520" height="80" fill="url(#onyx-board)"/>
+    <rect x="180" y="0" width="160" height="60" fill="url(#prism-bb)" opacity="0.5"/>
+  </g>
+
+  <!-- Tiny figure for scale, far right -->
+  <g transform="translate(1300, 740)">
+    <rect x="0" y="-50" width="3" height="50" fill="#1A1C26"/>
+    <circle cx="1.5" cy="-60" r="6" fill="#1A1C26"/>
+  </g>
+
+  <!-- Mockup label -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#3F4250">
+    <text x="40" y="870" font-size="13" letter-spacing="3">MK-03  /  OUT-OF-HOME  /  RIYADH PLAZA  /  DUSK</text>
+  </g>
+</svg>

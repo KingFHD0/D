@@ -1,38 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="NURA YouTube Thumbnail Preview">
-  <title>YouTube thumbnail — single-word headline format</title>
-  <rect width="1280" height="720" fill="#0A0A0B"/>
-
-  <!-- Subtle vignette using radial mask via two rects -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="NURA YouTube thumbnail">
+  <title>YouTube thumbnail, 16:9, prism gateway with strong headline</title>
   <defs>
-    <radialGradient id="vig" cx="35%" cy="40%" r="80%">
-      <stop offset="0%" stop-color="#1A1A1D"/>
-      <stop offset="100%" stop-color="#0A0A0B"/>
+    <radialGradient id="onyx-bg-y" cx="80%" cy="50%" r="90%">
+      <stop offset="0%"   stop-color="#1A1C26"/>
+      <stop offset="55%"  stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#06070A"/>
     </radialGradient>
+    <linearGradient id="prism-y" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="35%"  stop-color="#3E6CF0"/>
+      <stop offset="70%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+    <linearGradient id="prism-glow-y" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%"   stop-color="#3E6CF0" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#3E6CF0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4FE6D3" stop-opacity="0"/>
+    </linearGradient>
   </defs>
-  <rect width="1280" height="720" fill="url(#vig)"/>
 
-  <!-- Series label -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
-    <text x="80" y="100" font-size="18" letter-spacing="1.5" font-weight="500">FIELD NOTES  No. 042  ·  PROMPT CRAFT</text>
+  <rect width="1280" height="720" fill="url(#onyx-bg-y)"/>
+
+  <!-- Right-side aperture: pillars + lintel + beam -->
+  <g transform="translate(840, 80)">
+    <rect x="0" y="0" width="380" height="14" rx="7" fill="#F4F2EE"/>
+    <rect x="0"  y="40" width="50" height="500" fill="#F4F2EE"/>
+    <rect x="330" y="40" width="50" height="500" fill="#F4F2EE"/>
+    <polygon points="0,40 50,40 380,540 330,540" fill="url(#prism-y)"/>
+    <rect x="50" y="40" width="280" height="500" fill="url(#prism-glow-y)"/>
   </g>
 
-  <!-- Big single-word headline -->
-  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="300">
-    <text x="80" y="380" font-size="240" letter-spacing="-6">brief.</text>
+  <!-- Top label -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB">
+    <text x="80" y="100" font-size="18" letter-spacing="3" font-weight="500">FIELD NOTE  /  No. 042  /  PROMPT CRAFT</text>
+  </g>
+  <rect x="80" y="118" width="120" height="2" fill="url(#prism-y)"/>
+
+  <!-- Big headline -->
+  <g font-family="'Inter Display','Sohne',system-ui,sans-serif" font-weight="600">
+    <text x="80" y="350" font-size="180" fill="#F4F2EE" letter-spacing="-8">brief.</text>
+  </g>
+  <g font-family="Inter,system-ui,sans-serif" fill="#9AA0AB">
+    <text x="80" y="410" font-size="26" font-weight="400">why prompt engineering fails</text>
+    <text x="80" y="445" font-size="26" font-weight="400">one level above the prompt.</text>
   </g>
 
-  <!-- Sub-line -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD">
-    <text x="80" y="450" font-size="28" font-weight="400">why prompt engineering fails one level above the prompt.</text>
+  <!-- Footer -->
+  <rect x="80" y="600" width="700" height="1" fill="#FFFFFF" fill-opacity="0.18"/>
+  <g transform="translate(80, 630)">
+    <rect x="0"  y="4" width="32" height="3" rx="1.5" fill="#F4F2EE"/>
+    <rect x="0"  y="12" width="6" height="40" fill="#F4F2EE"/>
+    <rect x="26" y="12" width="6" height="40" fill="#F4F2EE"/>
+    <polygon points="0,12 6,12 32,52 26,52" fill="url(#prism-y)"/>
   </g>
-
-  <!-- Hairline -->
-  <rect x="80" y="520" width="120" height="1" fill="#3F3F45"/>
-
-  <!-- Monogram + brand -->
-  <g transform="translate(80, 580)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
-    <text x="0" y="50" font-size="56">N</text>
-    <rect x="5" y="0" width="34" height="4.5" rx="2.25"/>
+  <g font-family="Inter,system-ui,sans-serif">
+    <text x="120" y="660" font-size="20" font-weight="600" fill="#F4F2EE" letter-spacing="-0.3">NURA</text>
+    <text x="120" y="682" font-size="13" font-weight="400" fill="#9AA0AB" letter-spacing="2">APPLIED INTELLIGENCE</text>
   </g>
-  <text x="1200" y="640" font-family="Inter, system-ui, sans-serif" font-size="18" letter-spacing="1.4" font-weight="500" fill="#C9C9CD" text-anchor="end">NURA  ·  ACADEMY</text>
 </svg>

@@ -1,32 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="NURA T-10 Apple-style Educational Slide Preview">
-  <title>T-10 Apple-style Educational Slide — Carbon surface, single number</title>
-  <rect width="1080" height="1350" fill="#0A0A0B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="NURA T-10 Statistic Slide">
+  <title>T-10 Statistic Slide, big number with prism marker</title>
+  <defs>
+    <radialGradient id="onyx-bg-10" cx="20%" cy="10%" r="100%">
+      <stop offset="0%"   stop-color="#1A1C26"/>
+      <stop offset="50%"  stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#06070A"/>
+    </radialGradient>
+    <linearGradient id="prism-10" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="40%"  stop-color="#3E6CF0"/>
+      <stop offset="75%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+    <linearGradient id="prism-num" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%"   stop-color="#F4F2EE"/>
+      <stop offset="60%"  stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+  </defs>
 
-  <!-- Series label -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
-    <text x="88" y="120" font-size="18" letter-spacing="1.4" font-weight="500">PROMPT PATTERN  ·  COMPENDIUM</text>
+  <rect width="1080" height="1350" fill="url(#onyx-bg-10)"/>
+
+  <!-- Top header -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB">
+    <text x="80" y="120" font-size="20" letter-spacing="3" font-weight="500">PROMPT COMPENDIUM  /  CHAPTER 03</text>
+    <text x="1000" y="120" font-size="20" letter-spacing="3" font-weight="500" text-anchor="end">04 / 12</text>
+  </g>
+  <rect x="80" y="148" width="920" height="1" fill="#FFFFFF" fill-opacity="0.12"/>
+
+  <!-- Section index strip -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" font-size="14" letter-spacing="2" fill="#9AA0AB">
+    <text x="80" y="220">INDEX</text>
+  </g>
+  <rect x="80" y="232" width="60" height="3" fill="url(#prism-10)"/>
+
+  <!-- BIG number, optical centered -->
+  <g font-family="'Inter Display','Sohne',system-ui,sans-serif" font-weight="600" text-anchor="middle">
+    <text x="540" y="780" font-size="520" letter-spacing="-30" fill="url(#prism-num)">47</text>
   </g>
 
-  <!-- The big number, optical center (raised slightly above geometric center) -->
-  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="300" text-anchor="middle">
-    <text x="540" y="720" font-size="320" letter-spacing="-12">47</text>
-  </g>
-
-  <!-- Caption -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD" text-anchor="middle">
-    <text x="540" y="950" font-size="26" font-weight="400">The number of prompt patterns</text>
-    <text x="540" y="990" font-size="26" font-weight="400">that cover ninety percent</text>
-    <text x="540" y="1030" font-size="26" font-weight="400">of professional AI work.</text>
+  <!-- Caption block -->
+  <g font-family="Inter,system-ui,sans-serif" text-anchor="middle">
+    <text x="540" y="900" font-size="32" font-weight="600" fill="#F4F2EE" letter-spacing="-0.5">prompt patterns.</text>
+    <text x="540" y="940" font-size="20" font-weight="400" fill="#9AA0AB">Cover ninety percent of professional AI work.</text>
   </g>
 
   <!-- Hairline -->
-  <rect x="464" y="1090" width="152" height="1" fill="#3F3F45"/>
+  <rect x="450" y="985" width="180" height="1" fill="#FFFFFF" fill-opacity="0.18"/>
 
-  <!-- Footer / monogram -->
-  <g transform="translate(88, 1180)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
-    <text x="0" y="55" font-size="60">N</text>
-    <rect x="6" y="0" width="36" height="5" rx="2.5"/>
+  <!-- Three-up data row -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB" font-size="14" letter-spacing="2">
+    <text x="240" y="1080" text-anchor="middle">CRAFT</text>
+    <text x="540" y="1080" text-anchor="middle">REASONING</text>
+    <text x="840" y="1080" text-anchor="middle">SHIPPING</text>
+  </g>
+  <g font-family="'Inter Display',system-ui,sans-serif" fill="#F4F2EE" font-size="44" font-weight="600" text-anchor="middle" letter-spacing="-2">
+    <text x="240" y="1130">18</text>
+    <text x="540" y="1130">17</text>
+    <text x="840" y="1130">12</text>
   </g>
 
-  <text x="992" y="1230" font-family="Inter, system-ui, sans-serif" font-size="16" letter-spacing="1.4" font-weight="500" fill="#C9C9CD" text-anchor="end">NURA  ·  ACADEMY</text>
+  <!-- Bottom hairline -->
+  <rect x="80" y="1200" width="920" height="1" fill="#FFFFFF" fill-opacity="0.12"/>
+
+  <!-- Footer row -->
+  <g transform="translate(80, 1230)">
+    <rect x="0" y="6" width="38" height="3" rx="1.5" fill="#F4F2EE"/>
+    <rect x="0"  y="14" width="8" height="48" fill="#F4F2EE"/>
+    <rect x="30" y="14" width="8" height="48" fill="#F4F2EE"/>
+    <polygon points="0,14 8,14 38,62 30,62" fill="url(#prism-10)"/>
+  </g>
+  <g font-family="Inter,system-ui,sans-serif" fill="#F4F2EE">
+    <text x="140" y="1275" font-size="22" font-weight="600" letter-spacing="-0.3">NURA</text>
+    <text x="140" y="1300" font-size="14" font-weight="400" fill="#9AA0AB" letter-spacing="2">PROMPT COMPENDIUM</text>
+  </g>
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB" text-anchor="end">
+    <text x="1000" y="1275" font-size="14" letter-spacing="2">SAVE THIS POST  →</text>
+    <text x="1000" y="1300" font-size="14" letter-spacing="2">nura.studio/47</text>
+  </g>
 </svg>

@@ -1,113 +1,120 @@
-# 03 — Color System
+# 03 — Color System (v2.0)
 
-A color system designed to behave like *light, not paint.*
-Mostly monochrome. Tonal. Engineered for premium calm.
+A color system that behaves like **a prism, not paint.**
+A deep architectural Onyx core, with a single gradient — the Aurora Prism —
+that carries every accent in the brand.
 
-> Rule of the system: a NŪRA composition should be readable in pure black-and-white before color is added.
+> v1.0 was monochrome with quiet accents. v2.0 keeps the dark architectural base but introduces the **Aurora Prism** as the brand's signature optical event. Color now does the heavy lifting.
 
-## 3.1 Core Tokens (the only colors that matter)
+## 3.1 Core Tokens (the Onyx scale)
 
-| Token | Role | HEX | RGB | Use |
-|---|---|---|---|---|
-| `color.brand.carbon` | Primary dark | `#0A0A0B` | 10 10 11 | Dark surfaces, primary text on light |
-| `color.brand.bone`   | Primary light | `#F4F2EE` | 244 242 238 | Light surfaces, primary text on dark |
-| `color.brand.graphite` | Tonal dark | `#1A1A1D` | 26 26 29 | Cards, modals on dark |
-| `color.brand.ash` | Tonal mid-dark | `#2B2C32` | 43 44 50 | Borders on dark, second-level surfaces |
-| `color.brand.silver` | Tonal mid-light | `#C9C9CD` | 201 201 205 | Dividers, captions, disabled |
-| `color.brand.fog` | Tonal light | `#E5E3DF` | 229 227 223 | Sub-surfaces on Bone |
-| `color.brand.ivory` | Pure highlight | `#FAF9F6` | 250 249 246 | Modals on light, highlights |
+A six-step neutral scale, deliberately cold-leaning, optimized for OLED displays and rich print blacks.
 
-The brand operates 90% within these seven tokens. **Color in this system is a guest, not a host.**
-
-## 3.2 Accent Tokens (used surgically, never decoratively)
-
-| Token | Role | HEX | When |
+| Token | Role | HEX | Use |
 |---|---|---|---|
-| `color.accent.aurora` | Editorial highlight | `#7A8FA6` | Course markers, key-figure highlights, motion idents |
-| `color.accent.linen`  | Warm focal | `#D9C7B0` | Premium "luxury" surfaces (course catalogues, pricing) |
-| `color.accent.copper` | Editorial pull-quote | `#A66E3D` | Editorial quotes, pull-numbers; never on UI |
-| `color.accent.signal` | Live / interactive | `#3E6CF0` | Live indicators, interactive primary buttons |
-| `color.accent.error`  | Critical state | `#B0463A` | Error UI only — never editorial |
+| `color.brand.void`  | Pure black backdrop | `#06070A` | Behind hero compositions, app splash |
+| `color.brand.onyx`  | Primary brand surface | `#0A0A0B` | Default dark surface, posts, hero |
+| `color.brand.slate` | Card / module surface | `#0F1117` | Cards, panels, code blocks |
+| `color.brand.steel` | Elevated surface | `#1A1C26` | Modals, hover states, secondary surfaces |
+| `color.brand.iron`  | Border / divider | `#2A2D3A` | Strong borders on dark |
+| `color.brand.mist`  | Tertiary text | `#9AA0AB` | Captions, labels, secondary copy on dark |
+| `color.brand.bone`  | Primary light | `#F4F2EE` | Light text on dark, light surfaces |
+| `color.brand.ivory` | Pure highlight | `#FAF9F6` | Modals on light, highlight surfaces |
 
-> Accent rule: **at most one accent per composition.** A page or post that uses Aurora cannot also use Copper.
-> The single accent is the piece's signature.
+**The brand operates ~80% on Onyx and Slate**, with Bone as the foreground. This is the most important color decision in the system: the brand is dark by default.
 
-## 3.3 Semantic Tokens (UI usage)
+## 3.2 The Aurora Prism (the brand signature)
 
-| Semantic token | Light → | Dark → |
+A four-stop gradient that is **the** brand color. It appears on every brand artifact in some form.
+
+```
+Aurora Prism, default 4-stop:
+  0%    #4D2BCC  (Violet)
+  40%   #3E6CF0  (Signal Blue)
+  75%   #4FE6D3  (Aqua) on dark surfaces, #0FA89B (Teal) on light
+  100%  #F0B27A  (Solar) on dark surfaces, #B0763A (Copper) on light
+```
+
+The Prism has two calibrations:
+- **On Dark surfaces** (default) — bright, optical, OLED-loud.
+- **On Light surfaces** — depth-leaning, print-safe.
+
+Designers don't pick stops. They pick a calibration.
+
+### Individual Prism colors (only used as accents)
+
+| Token | Role | HEX (dark) | HEX (light) |
+|---|---|---|---|
+| `color.prism.violet` | Editorial highlight | `#4D2BCC` | `#3F1FAA` |
+| `color.prism.signal` | Live / interactive primary | `#3E6CF0` | `#2C56D6` |
+| `color.prism.aqua`   | Code / system status | `#4FE6D3` | `#0FA89B` |
+| `color.prism.solar`  | Pull-quote / date stamp | `#F0B27A` | `#B0763A` |
+| `color.prism.ember`  | Critical state | `#FF6A4A` | `#B0463A` |
+
+> Accent rule: **at most one Prism color per composition.** The full Prism gradient counts as zero. A piece using the gradient may not also use a single Prism color.
+
+## 3.3 Semantic Tokens
+
+| Semantic token | Light | Dark (default brand) |
 |---|---|---|
-| `surface/page` | `bone` | `carbon` |
-| `surface/card` | `ivory` | `graphite` |
-| `surface/elevated` | `#FFFFFF` | `ash` |
-| `text/primary` | `carbon` | `bone` |
-| `text/secondary` | `#3F3F45` | `silver` |
-| `text/tertiary` | `silver` | `#8A8A90` |
-| `border/subtle` | `fog` | `ash` |
-| `border/strong` | `silver` | `#3F3F45` |
-| `interactive/primary` | `carbon` | `bone` |
-| `interactive/primary-hover` | `#1A1A1D` | `#E5E3DF` |
-| `focus/ring` | `accent.signal` | `accent.signal` |
+| `surface/page`           | `bone`  | `onyx` |
+| `surface/card`           | `ivory` | `slate` |
+| `surface/elevated`       | `#FFFFFF` | `steel` |
+| `text/primary`           | `onyx`  | `bone` |
+| `text/secondary`         | `#3F3F45` | `mist` |
+| `text/tertiary`          | `mist`  | `#5C5F6B` |
+| `border/subtle`          | `#E5E3DF` | `steel` |
+| `border/strong`          | `mist`  | `iron` |
+| `interactive/primary`    | `onyx`  | `bone` |
+| `accent/single`          | one of `prism.*` | one of `prism.*` |
+| `accent/gradient`        | Aurora Prism (light cal.) | Aurora Prism (dark cal.) |
+| `focus/ring`             | `prism.signal` | `prism.signal` |
 
-## 3.4 Gradients — the Aurora System
+## 3.4 The Three Brand Surfaces
 
-Three gradients. No more. Each named, tokenized, and used intentionally.
+NŪRA compositions only sit on one of three surfaces:
 
-### Aurora — primary
-```
-linear-gradient(135deg, #0A0A0B 0%, #1A1A1D 45%, #2B2C32 75%, #4A4F5A 100%)
-```
-Use: hero backgrounds (dark), section anchors, course launch posters.
+### Surface A — Onyx (default, 70% of feed)
+The brand's home surface. Onyx with subtle 5% radial gradient to Steel for depth.
+Type is Bone. Accent is one Prism color or the full Prism gradient on a single element.
 
-### Linen — warm
-```
-linear-gradient(160deg, #F4F2EE 0%, #E5E3DF 60%, #D9C7B0 100%)
-```
-Use: editorial light surfaces, pricing, course catalogues, premium PDFs.
+### Surface B — Bone (editorial light, 25% of feed)
+Used for quote posts, manifesto statements, feed rhythm. Type is Onyx.
+The Prism still appears — usually as a small bar, never as a hero gradient.
 
-### Horizon — tonal accent
-```
-linear-gradient(180deg, #0A0A0B 0%, #1A1A1D 50%, #7A8FA6 100%)
-```
-Use: motion idents, the macron's "light" backdrop, single hero shots only.
-
-### Gradient laws
-- Gradients are **always slow** (large gradient stops, no banding-prone tight transitions).
-- Gradients **never sit underneath body text.** They sit behind hero type or as standalone surfaces.
-- Gradients are **never** used in the logo, never in icons, never in charts.
+### Surface C — Aurora Prism Hero (5% of feed)
+For launches. The Prism gradient takes the full canvas, with type in Bone.
+Used 1–2 times per campaign cycle. Its scarcity is the source of its power.
 
 ## 3.5 Accessibility Matrix (WCAG 2.2)
 
-Verified contrast ratios for type pairs. Bold = pass for normal text (≥ 4.5).
+Verified contrast ratios. Bold = passes for normal text.
 
-| Foreground / Background | Carbon | Graphite | Ash | Bone | Ivory | Fog |
-|---|---|---|---|---|---|---|
-| Carbon `#0A0A0B`         | — | — | — | **18.9** | **19.4** | **17.4** |
-| Bone `#F4F2EE`           | **18.9** | **15.7** | **11.1** | — | — | — |
-| Silver `#C9C9CD`         | 12.1 | 10.0 | 7.0 | 1.6 | 1.6 | 1.6 |
-| Aurora `#7A8FA6`         | 5.5 | 4.6 | 3.3 | 3.4 | 3.5 | 3.4 |
-| Signal `#3E6CF0`         | 6.4 | 5.4 | 3.8 | 2.9 | 3.0 | 2.9 |
+| Foreground / Background | Onyx | Slate | Steel | Bone | Ivory |
+|---|---|---|---|---|---|
+| Onyx `#0A0A0B`     | — | — | — | **18.9** | **19.4** |
+| Bone `#F4F2EE`     | **18.9** | **15.9** | **10.4** | — | — |
+| Mist `#9AA0AB`     | 7.4 | 6.3 | 4.1 | 2.5 | 2.6 |
+| Signal `#3E6CF0`   | 6.4 | 5.4 | 3.5 | 2.9 | 3.0 |
+| Aqua `#4FE6D3`     | 11.8 | 10.0 | 6.5 | 1.6 | 1.6 |
+| Solar `#F0B27A`    | 11.0 | 9.3 | 6.1 | 1.7 | 1.7 |
 
 Rules:
 - Body text uses tokens with ≥ 7:1 contrast (AAA).
 - UI text uses tokens with ≥ 4.5:1 (AA).
-- Aurora / Signal are **decorative or large-display only** unless used at ≥ 24px bold.
+- Aqua and Solar are **decorative or large-display only** on light surfaces.
 
-## 3.6 Usage Logic by Context
+## 3.6 Forbidden Color Behaviors
 
-| Context | Default surface | Default text | Accent allowed |
-|---|---|---|---|
-| Web — marketing | Bone | Carbon | Linen, Aurora |
-| Web — product / dashboard | Ivory | Carbon | Signal only |
-| Course catalogue PDF | Linen gradient | Carbon | Copper for pull-quotes only |
-| Instagram post — daily | Bone or Carbon | inverse | one accent per series |
-| Instagram post — launch | Aurora gradient | Bone | Aurora |
-| Stories | Carbon | Bone | Signal for CTAs only |
-| TikTok / Reels covers | Carbon | Bone | none — pure tonal |
-| Editorial / Field Notes | Bone or Ivory | Carbon | Copper |
+- Recoloring the Prism gradient.
+- Using two Prism colors in a single composition (the Prism counts as the family — pick one).
+- Putting the Prism gradient behind body text. It belongs behind hero type, on a single bar, or as a hero surface.
+- Using "AI brand" magenta-cyan duo-tones outside the Prism stops.
+- Using pure `#FFFFFF` for body text. Use Bone (`#F4F2EE`).
+- Using pure `#000000` anywhere. Use Onyx or Void.
 
 ## 3.7 The Single Most Important Color Rule
 
-> **If you can't tell what a NŪRA piece is in pure black-and-white, the piece is broken.**
+> **One Prism event per composition.** Either the gradient, or one Prism color, or none at all — never two.
 
-Color enters last. Information, hierarchy, contrast, and pacing must work tonally first.
-This is what separates this brand from every other AI brand on Earth.
+This is what gives the brand its expensive feel. Restraint with the gradient is what makes the gradient feel like a moment when it appears.

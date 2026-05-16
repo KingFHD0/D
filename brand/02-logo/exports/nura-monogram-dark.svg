@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="NŪRA monogram">
-  <title>NŪRA monogram — Bone on dark surfaces</title>
-  <g fill="#F4F2EE" font-family="'Inter Display','Söhne','Helvetica Neue',Arial,sans-serif" font-weight="500">
-    <text x="80" y="120" text-anchor="middle" font-size="118" letter-spacing="0">N</text>
-    <rect x="38" y="24" width="84" height="9" rx="4.5" ry="4.5"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="NURA monogram on dark surfaces">
+  <title>NURA Aperture-N monogram, prism diagonal, light theme on dark</title>
+  <defs>
+    <linearGradient id="prism-d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="35%"  stop-color="#3E6CF0"/>
+      <stop offset="70%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+  </defs>
+  <!-- Macron / lintel -->
+  <rect x="44" y="18" width="112" height="6" rx="3" fill="#F4F2EE"/>
+  <!-- Left pillar -->
+  <rect x="44" y="40" width="22" height="140" fill="#F4F2EE"/>
+  <!-- Right pillar -->
+  <rect x="134" y="40" width="22" height="140" fill="#F4F2EE"/>
+  <!-- Prism diagonal: top-left to bottom-right -->
+  <polygon points="44,40 66,40 156,180 134,180" fill="url(#prism-d)"/>
 </svg>

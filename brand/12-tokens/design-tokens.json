@@ -1,54 +1,72 @@
 {
-  "_description": "NURA design tokens. W3C-style. Single source of truth for Figma variables and engineering theme.",
-  "_version": "1.0.0",
+  "_description": "NURA design tokens v2.0. Onyx core + Aurora Prism. Single source of truth for Figma variables and engineering theme.",
+  "_version": "2.0.0",
 
   "color": {
     "brand": {
-      "carbon":   { "type": "color", "value": "#0A0A0B" },
-      "graphite": { "type": "color", "value": "#1A1A1D" },
-      "ash":      { "type": "color", "value": "#2B2C32" },
-      "silver":   { "type": "color", "value": "#C9C9CD" },
-      "fog":      { "type": "color", "value": "#E5E3DF" },
-      "bone":     { "type": "color", "value": "#F4F2EE" },
-      "ivory":    { "type": "color", "value": "#FAF9F6" }
+      "void":  { "type": "color", "value": "#06070A" },
+      "onyx":  { "type": "color", "value": "#0A0A0B" },
+      "slate": { "type": "color", "value": "#0F1117" },
+      "steel": { "type": "color", "value": "#1A1C26" },
+      "iron":  { "type": "color", "value": "#2A2D3A" },
+      "mist":  { "type": "color", "value": "#9AA0AB" },
+      "bone":  { "type": "color", "value": "#F4F2EE" },
+      "ivory": { "type": "color", "value": "#FAF9F6" }
     },
-    "accent": {
-      "aurora": { "type": "color", "value": "#7A8FA6" },
-      "linen":  { "type": "color", "value": "#D9C7B0" },
-      "copper": { "type": "color", "value": "#A66E3D" },
-      "signal": { "type": "color", "value": "#3E6CF0" },
-      "error":  { "type": "color", "value": "#B0463A" }
+    "prism": {
+      "violet": { "type": "color", "value": "#4D2BCC", "valueLight": "#3F1FAA" },
+      "signal": { "type": "color", "value": "#3E6CF0", "valueLight": "#2C56D6" },
+      "aqua":   { "type": "color", "value": "#4FE6D3", "valueLight": "#0FA89B" },
+      "solar":  { "type": "color", "value": "#F0B27A", "valueLight": "#B0763A" },
+      "ember":  { "type": "color", "value": "#FF6A4A", "valueLight": "#B0463A" }
     },
     "semantic": {
+      "dark": {
+        "surface":            { "type": "color", "value": "{color.brand.onyx}" },
+        "surfaceCard":        { "type": "color", "value": "{color.brand.slate}" },
+        "surfaceElevated":    { "type": "color", "value": "{color.brand.steel}" },
+        "textPrimary":        { "type": "color", "value": "{color.brand.bone}" },
+        "textSecondary":      { "type": "color", "value": "{color.brand.mist}" },
+        "textTertiary":       { "type": "color", "value": "#5C5F6B" },
+        "borderSubtle":       { "type": "color", "value": "{color.brand.steel}" },
+        "borderStrong":       { "type": "color", "value": "{color.brand.iron}" },
+        "interactivePrimary": { "type": "color", "value": "{color.brand.bone}" },
+        "focus":              { "type": "color", "value": "{color.prism.signal}" }
+      },
       "light": {
         "surface":            { "type": "color", "value": "{color.brand.bone}" },
         "surfaceCard":        { "type": "color", "value": "{color.brand.ivory}" },
         "surfaceElevated":    { "type": "color", "value": "#FFFFFF" },
-        "textPrimary":        { "type": "color", "value": "{color.brand.carbon}" },
+        "textPrimary":        { "type": "color", "value": "{color.brand.onyx}" },
         "textSecondary":      { "type": "color", "value": "#3F3F45" },
-        "textTertiary":       { "type": "color", "value": "{color.brand.silver}" },
-        "borderSubtle":       { "type": "color", "value": "{color.brand.fog}" },
-        "borderStrong":       { "type": "color", "value": "{color.brand.silver}" },
-        "interactivePrimary": { "type": "color", "value": "{color.brand.carbon}" },
-        "focus":              { "type": "color", "value": "{color.accent.signal}" }
-      },
-      "dark": {
-        "surface":            { "type": "color", "value": "{color.brand.carbon}" },
-        "surfaceCard":        { "type": "color", "value": "{color.brand.graphite}" },
-        "surfaceElevated":    { "type": "color", "value": "{color.brand.ash}" },
-        "textPrimary":        { "type": "color", "value": "{color.brand.bone}" },
-        "textSecondary":      { "type": "color", "value": "{color.brand.silver}" },
-        "textTertiary":       { "type": "color", "value": "#8A8A90" },
-        "borderSubtle":       { "type": "color", "value": "{color.brand.ash}" },
-        "borderStrong":       { "type": "color", "value": "#3F3F45" },
-        "interactivePrimary": { "type": "color", "value": "{color.brand.bone}" },
-        "focus":              { "type": "color", "value": "{color.accent.signal}" }
+        "textTertiary":       { "type": "color", "value": "{color.brand.mist}" },
+        "borderSubtle":       { "type": "color", "value": "#E5E3DF" },
+        "borderStrong":       { "type": "color", "value": "{color.brand.mist}" },
+        "interactivePrimary": { "type": "color", "value": "{color.brand.onyx}" },
+        "focus":              { "type": "color", "value": "{color.prism.signal}" }
       }
     },
     "gradient": {
-      "aurora":  { "type": "gradient", "value": "linear-gradient(135deg, #0A0A0B 0%, #1A1A1D 45%, #2B2C32 75%, #4A4F5A 100%)" },
-      "linen":   { "type": "gradient", "value": "linear-gradient(160deg, #F4F2EE 0%, #E5E3DF 60%, #D9C7B0 100%)" },
-      "horizon": { "type": "gradient", "value": "linear-gradient(180deg, #0A0A0B 0%, #1A1A1D 50%, #7A8FA6 100%)" }
+      "prismDark": {
+        "type": "gradient",
+        "value": "linear-gradient(135deg, #4D2BCC 0%, #3E6CF0 35%, #4FE6D3 70%, #F0B27A 100%)"
+      },
+      "prismLight": {
+        "type": "gradient",
+        "value": "linear-gradient(135deg, #3F1FAA 0%, #2C56D6 35%, #0FA89B 70%, #B0763A 100%)"
+      },
+      "prismHorizontal": {
+        "type": "gradient",
+        "value": "linear-gradient(90deg, #4D2BCC 0%, #3E6CF0 40%, #4FE6D3 75%, #F0B27A 100%)"
+      },
+      "prismGlow": {
+        "type": "gradient",
+        "value": "linear-gradient(180deg, rgba(62,108,240,0) 0%, rgba(62,108,240,0.45) 50%, rgba(79,230,211,0) 100%)"
+      },
+      "onyxRadial": {
+        "type": "gradient",
+        "value": "radial-gradient(circle at 20% 15%, #1A1C26 0%, #0A0A0B 60%, #06070A 100%)"
+      }
     }
   },
 
@@ -70,8 +88,8 @@
     "none": { "type": "dimension", "value": "0px" },
     "sm":   { "type": "dimension", "value": "8px" },
     "md":   { "type": "dimension", "value": "12px" },
-    "lg":   { "type": "dimension", "value": "16px" },
-    "xl":   { "type": "dimension", "value": "24px" },
+    "lg":   { "type": "dimension", "value": "20px" },
+    "xl":   { "type": "dimension", "value": "28px" },
     "pill": { "type": "dimension", "value": "999px" }
   },
 
@@ -83,9 +101,9 @@
   },
 
   "fontWeight": {
-    "light":   { "type": "fontWeight", "value": 300 },
-    "regular": { "type": "fontWeight", "value": 400 },
-    "medium":  { "type": "fontWeight", "value": 500 }
+    "regular":  { "type": "fontWeight", "value": 400 },
+    "medium":   { "type": "fontWeight", "value": 500 },
+    "semibold": { "type": "fontWeight", "value": 600 }
   },
 
   "fontSize": {
@@ -93,34 +111,38 @@
     "bodyS":      { "type": "dimension", "value": "14px" },
     "bodyM":      { "type": "dimension", "value": "16px" },
     "bodyL":      { "type": "dimension", "value": "18px" },
-    "headingS":   { "type": "dimension", "value": "20px" },
-    "headingM":   { "type": "dimension", "value": "24px" },
-    "headingL":   { "type": "dimension", "value": "32px" },
-    "displayM":   { "type": "dimension", "value": "44px" },
-    "displayL":   { "type": "dimension", "value": "56px" },
-    "displayXl":  { "type": "dimension", "value": "72px" },
-    "display2xl": { "type": "dimension", "value": "96px" }
+    "headingS":   { "type": "dimension", "value": "22px" },
+    "headingM":   { "type": "dimension", "value": "28px" },
+    "headingL":   { "type": "dimension", "value": "40px" },
+    "displayM":   { "type": "dimension", "value": "56px" },
+    "displayL":   { "type": "dimension", "value": "80px" },
+    "displayXl":  { "type": "dimension", "value": "120px" },
+    "display2xl": { "type": "dimension", "value": "180px" },
+    "display3xl": { "type": "dimension", "value": "240px" },
+    "display4xl": { "type": "dimension", "value": "520px" }
   },
 
   "lineHeight": {
-    "display": { "type": "number", "value": 1.0 },
-    "heading": { "type": "number", "value": 1.2 },
+    "display": { "type": "number", "value": 0.95 },
+    "heading": { "type": "number", "value": 1.1 },
     "body":    { "type": "number", "value": 1.6 }
   },
 
   "letterSpacing": {
+    "displayHero":  { "type": "string", "value": "-0.045em" },
     "displayTight": { "type": "string", "value": "-0.025em" },
     "headingTight": { "type": "string", "value": "-0.005em" },
     "body":         { "type": "string", "value": "0em" },
-    "labelLoose":   { "type": "string", "value": "0.08em" },
-    "wordmark":     { "type": "string", "value": "0.04em" }
+    "mono":         { "type": "string", "value": "0.15em" },
+    "labelLoose":   { "type": "string", "value": "0.20em" }
   },
 
   "shadow": {
     "none":    { "type": "shadow", "value": "none" },
-    "subtle":  { "type": "shadow", "value": "0 1px 2px rgba(10,10,11,0.04)" },
-    "card":    { "type": "shadow", "value": "0 8px 24px rgba(10,10,11,0.06)" },
-    "modal":   { "type": "shadow", "value": "0 24px 64px rgba(10,10,11,0.12)" }
+    "subtle":  { "type": "shadow", "value": "0 1px 2px rgba(6,7,10,0.4)" },
+    "card":    { "type": "shadow", "value": "0 12px 32px rgba(6,7,10,0.5)" },
+    "modal":   { "type": "shadow", "value": "0 32px 80px rgba(6,7,10,0.7)" },
+    "prismGlow": { "type": "shadow", "value": "0 0 64px rgba(62,108,240,0.35)" }
   },
 
   "motion": {
@@ -131,8 +153,8 @@
       "default":  { "type": "duration", "value": "240ms" },
       "slow":     { "type": "duration", "value": "360ms" },
       "reveal":   { "type": "duration", "value": "480ms" },
-      "ident":    { "type": "duration", "value": "600ms" },
-      "keynote":  { "type": "duration", "value": "1000ms" }
+      "ident":    { "type": "duration", "value": "1000ms" },
+      "keynote":  { "type": "duration", "value": "1600ms" }
     },
     "easing": {
       "soft":    { "type": "cubicBezier", "value": [0.2, 0.0, 0.0, 1.0] },

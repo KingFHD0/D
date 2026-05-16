@@ -1,161 +1,151 @@
-# 02 — Logo System
+# 02 — Logo System (v2.0)
 
-The NŪRA mark is built on a single geometric idea: **a horizon of light reduced to its smallest possible expression.**
-A bar above an N. A line of light above a name.
+The NŪRA mark is built on a single architectural idea:
+**a gateway of light — two pillars, a lintel above, and a prism beam passing through.**
 
-This is the entire logo system. Everything that follows is variation on that single idea.
+This is the entire logo system. Every variant is a reduction of that one image.
+
+> v1.0 of this system was a wordmark with a small macron. v2.0 elevates the mark to a structural symbol — the **Aperture-N** — which gives the brand a real ownable shape.
 
 ## 2.1 Logo Family
 
 | Variant | When to use |
 |---|---|
-| **Wordmark — Primary** `NŪRA` | Default for web, print, headers, partnerships. |
-| **Wordmark — Editorial** `Nūra` | Long-form editorial, footnotes, captions. |
-| **Monogram** `N̄` | App icon, favicon, social avatar, watermark, embossing. |
-| **Symbol — Horizon** `▔` (a stand-alone horizon bar with a soft vertex) | Pattern, decorative, motion idents, background marks. |
-| **Lockup — Horizontal** `N̄  NŪRA` | Hero placements where both mark and word are needed. |
-| **Lockup — Stacked** monogram over wordmark | Square containers, merchandise, business cards. |
-| **Bilingual lockup** `NŪRA · نُورا` | MENA-facing materials, bilingual launches. |
+| **Aperture-N Monogram** | Default mark. App icon, favicon, social avatar, stationery, embossing. |
+| **Wordmark — Primary** `NURA` with prism macron | Web, print, headers, partnerships. |
+| **Lockup — Horizontal** Monogram + wordmark | Hero placements, business cards, signage. |
+| **Bilingual Lockup** `NURA · نورا` | MENA-facing materials, bilingual launches. |
+| **Prism Bar** | Decorative, dividers, motion idents, background mark. |
+| **Wordmark — Editorial** `Nūra` (mixed-case) | Long-form editorial, footnotes only. |
 
-## 2.2 Construction — the Wordmark
-
-The wordmark is **set in the brand display font (see §04) at a custom configuration:**
+## 2.2 The Aperture-N Monogram (the new flagship mark)
 
 ```
-Font:           NŪRA Display (custom-tuned Söhne / Inter Display variable)
-Weight:         Medium (500)
-Tracking:       +40 (0.040em) at large sizes; +20 at small sizes
-Optical size:   Display (>= 32px)
-Case:           ALL CAPS for the primary wordmark
-Macron:         A custom-drawn flat bar above the U, 1.4× the cap height in width,
-                vertical position aligned to optical cap-line + 0.18em.
-                Stroke = stem weight × 0.85.
+[ ━━━━━━━━━━━━━━━━━ ]    ← lintel (the macron, now structural)
+[ █ ]   ╲    [ █ ]
+[ █ ]    ╲   [ █ ]       ← prism diagonal cuts from
+[ █ ]     ╲  [ █ ]         top-left pillar to bottom-right pillar
+[ █ ]      ╲ [ █ ]
+[ █ ]       ╲[ █ ]
 ```
 
-The macron is the only non-systemic glyph in the logo. It is **never** decorative —
-it is the brand. It is hand-tuned and replaced as a custom glyph in production files.
+**Construction (200×200 viewBox):**
+- Lintel: 112×6 rounded rectangle, top.
+- Two pillars: 22×140, vertical, separated by a clear column.
+- Prism polygon: a parallelogram from the inside-top of the left pillar to the inside-bottom of the right pillar, filled with the **Aurora Prism** gradient.
 
-### Grid
+The prism diagonal is the critical element — it transforms an architectural N into the **pass-through of light** that the brand is named for.
 
-The wordmark is constructed on a **10×4 unit grid**.
-- Cap height = 4 units.
-- Letter height = 4 units.
-- Macron width = 5.6 units.
-- Macron stroke = 0.55 units.
-- Tracking unit = 0.4 units between glyphs.
-
-## 2.3 Construction — the Monogram
+## 2.3 The Wordmark
 
 ```
-N̄  →  the letter N in NŪRA Display Medium, with the macron extended to span the full
-       cap-width of the N. The macron becomes a horizon line above the letter.
+  ┌━━━━━━━━━━┐                     ← prism macron over the U
+N U R A
 ```
 
-- Drawn inside a 1×1 square container with **0.5 unit safe-area** on every side.
-- Used as the foundation of the app icon, favicon, and avatar.
-- The horizon bar always aligns to a 7° optical adjustment above the cap-line — this prevents
-  the bar from appearing to sit on top of the letter at small sizes.
+- Set in a heavy display weight (Söhne Buch / Halbfett at Medium 600).
+- Tracking: -2.5% at display sizes — confidence, not delicacy.
+- The macron is hand-tuned, drawn as a **prism gradient bar**, not a typeface glyph.
+- The macron sits above the U and spans 84/720 of the wordmark width.
+
+This is no longer a quiet wordmark — it's a confident one. The prism in the macron carries all the brand's color in a single 8-pixel-tall ribbon.
 
 ## 2.4 Clear Space
 
 ```
-Clear space = the height of the macron stroke × 8.
+Clear space = the height of the lintel × 8.
 ```
 
-Approximation: in any layout, the empty space around the logo on every side
-must equal at least the height of the capital letter. Twice that is preferred.
+In any layout, the empty space around the logo on every side must equal at least the height of the capital letter. Twice that is preferred.
 
 ## 2.5 Minimum Sizes
 
-| Surface | Minimum size |
-|---|---|
-| Web — wordmark | 64 px wide |
-| Web — monogram | 24 px wide |
-| Print — wordmark | 18 mm wide |
-| Print — monogram | 6 mm wide |
-| Favicon | 16 × 16 px (use monogram, single color, no macron at 16px) |
-| App icon iOS | 1024 × 1024 (monogram on a single tonal background) |
+| Surface | Minimum size | Note |
+|---|---|---|
+| Web — wordmark | 96 px wide | macron at 12 px width minimum |
+| Web — monogram | 32 px wide | prism diagonal preserved |
+| Print — wordmark | 22 mm wide | |
+| Print — monogram | 8 mm wide | |
+| Favicon | 16 × 16 px | use **flat-prism** mono variant — see §2.10 |
+| App icon iOS | 1024 × 1024 | full Aperture-N centered on Onyx, prism preserved |
 
-> Below 16px, the macron is **dropped** and the monogram becomes a pure `N`. This is
-> a deliberate degradation — never compress the macron, never let it touch the letter.
+> Below 16px, the prism diagonal is rendered as a flat single color (Signal Blue), and the lintel is dropped. This is the **Compact Aperture** form.
 
 ## 2.6 Color Pairings
 
-| Background | Mark color |
-|---|---|
-| Carbon `#0A0A0B` | Bone `#F4F2EE` |
-| Bone `#F4F2EE` | Carbon `#0A0A0B` |
-| Graphite `#1A1A1D` | Bone `#F4F2EE` |
-| Silver `#C9C9CD` | Carbon `#0A0A0B` |
-| Brand gradient (Aurora) | Bone `#F4F2EE` |
-| Photographic surfaces | Bone — only over surfaces with ≥7:1 contrast against the mark. |
+| Background | Mark color | Prism |
+|---|---|---|
+| Onyx `#0A0A0B` | Bone `#F4F2EE` | full prism gradient |
+| Bone `#F4F2EE` | Onyx `#0A0A0B` | full prism gradient |
+| Slate `#0F1117` | Bone | full prism gradient |
+| Mist `#9AA0AB` | Onyx | mono — Signal Blue only |
+| Photographic surfaces | Bone over a 25% Onyx scrim | full prism gradient |
 
-The logo is **never** used in any accent color. Only Carbon, Bone, or Silver.
-This is the single most enforced rule of the system.
+**The prism is never replaced by a single color (other than in the Compact Aperture sub-16px form).** Recoloring the prism is the single most enforced rule of the system.
 
 ## 2.7 Incorrect Usage
 
 Do not:
-- Stretch, condense, or rotate the wordmark.
-- Recreate the macron in a different font.
-- Apply drop shadows, glows, bevels, or strokes.
-- Place over photography without the prescribed scrim (see §05.6).
-- Use any color other than Carbon, Bone, Silver.
-- Animate the wordmark by deforming letterforms — only opacity and translation are permitted.
-- Use the monogram inside a circular container at sizes < 64 px (the macron will close the eye of the N).
-- Recreate the bilingual lockup with mismatched optical sizes between Latin and Arabic.
+- Stretch, condense, or rotate any element.
+- Recreate the lintel or prism in a different gradient.
+- Apply drop shadows, glows, bevels, or strokes to the mark itself.
+- Put the prism diagonal on a different angle.
+- Place over photography without the prescribed scrim.
+- Animate by deforming the pillars — only opacity, translation, and the prism's left-to-right reveal are permitted.
+- Use the bilingual lockup with mismatched optical sizes between Latin and Arabic.
 
 ## 2.8 Dark / Light Mode
 
-| Mode | Mark color | Background |
+| Mode | Pillars | Prism |
 |---|---|---|
-| Light | Carbon | Bone |
-| Dark | Bone | Carbon |
-| Editorial dark | Silver | Graphite (rare, used for footers and credits only) |
-
-The logo always uses tonal contrast — **never** an accent color, **never** a brand gradient
-applied to the letterforms themselves. Brand gradients sit *behind* the logo, never in it.
+| Dark (default brand) | Bone | Full Aurora Prism gradient |
+| Light | Onyx | Full Aurora Prism gradient |
+| Editorial dark | Mist | Full Aurora Prism gradient (rare, footers/credits only) |
+| Compact (≤16px) | inherits | Signal Blue (#3E6CF0) only |
 
 ## 2.9 Sub-brand Lockups
 
 ```
-NŪRA  Academy
-NŪRA  Studio
-NŪRA  Lab
-NŪRA  Live
-NŪRA  Field Notes
+NURA  Academy
+NURA  Studio
+NURA  Lab
+NURA  Live
+NURA  Field Notes
 ```
 
 Rules:
-- The sub-brand name is set in the same font, **regular weight**, at **62%** of the wordmark's optical size.
-- A **single fixed-width gap** equal to 1.5 cap-heights separates `NŪRA` and the sub-brand.
-- The sub-brand uses sentence case, never all-caps.
-- No vertical bar, slash, or bullet between them. The space is the divider.
+- The sub-brand name is set in the same display family at **40%** of the wordmark's optical size, **regular weight**.
+- A vertical hairline divider (1px Mist) sits between `NURA` and the sub-brand, with 1.5 cap-heights of clear space on each side.
+- Sub-brand uses sentence case, never all-caps.
 
 ## 2.10 Motion Identity
 
-The macron is the carrier of motion.
+The prism diagonal is the carrier of motion.
 
-- **Ident in:** the macron draws left-to-right at `cubic-bezier(0.2, 0.0, 0.0, 1.0)` over 600ms,
-  then the wordmark fades in beneath it from 0 to 100% opacity over 320ms.
-- **Ident out:** wordmark fades to 0 over 240ms, macron retracts right-to-left over 480ms.
-- The motion is silent by default. If sound is required, use a single soft tonal swell — never a synth-stab.
+- **Ident in (1.0s):**
+  Frame 0–600ms — the lintel draws left-to-right at `cubic-bezier(0.6, 0, 0.2, 1)`.
+  Frame 100–800ms — the two pillars fade in from below, staggered 80ms.
+  Frame 400–1000ms — the prism diagonal reveals via clip-path from top-left to bottom-right.
+- **Ident out (0.6s):**
+  Reverse order, half durations.
+- **Idle loop (subtle, 4s cycle):**
+  The prism diagonal pulses its saturation by ±3% only. No movement of the geometry.
 
-## 2.11 Files (production export targets)
+Sound (optional): a single tonal swell, no synth-stab.
+
+## 2.11 Files
 
 ```
-/02-logo/exports/
-  nura-wordmark-light.svg
-  nura-wordmark-dark.svg
-  nura-monogram-light.svg
-  nura-monogram-dark.svg
-  nura-lockup-horizontal.svg
-  nura-lockup-stacked.svg
-  nura-bilingual.svg
-  nura-app-icon-1024.png
-  nura-favicon-32.png
-  nura-favicon-16.png      ← macron-stripped variant
-  nura-social-avatar-1080.png
+brand/02-logo/exports/
+  nura-monogram-light.svg      ← Aperture-N on light
+  nura-monogram-dark.svg       ← Aperture-N on dark
+  nura-wordmark-light.svg      ← NURA + prism macron, dark on light
+  nura-wordmark-dark.svg       ← NURA + prism macron, light on dark
+  nura-lockup-horizontal.svg   ← Aperture-N + wordmark
+  nura-bilingual.svg           ← NURA · نورا
+  nura-symbol-horizon.svg      ← Prism bar (decorative)
+  nura-app-icon.svg            ← 1024 app icon, Aperture-N on Onyx
+  nura-feature-board.svg       ← Logo system reference board
 ```
 
-Every SVG ships with `viewBox`, no embedded CSS, no filters, no raster fallbacks.
+Every SVG ships flat (no embedded CSS, no filters, no raster fallbacks).

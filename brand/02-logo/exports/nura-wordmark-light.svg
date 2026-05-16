@@ -1,8 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" role="img" aria-label="NŪRA">
-  <title>NŪRA wordmark — Carbon on light surfaces</title>
-  <g fill="#0A0A0B" font-family="'Inter Display','Söhne','Helvetica Neue',Arial,sans-serif" font-weight="500">
-    <text x="240" y="118" text-anchor="middle" font-size="120" letter-spacing="4.8">NURA</text>
-    <!-- Hand-drawn macron above the U (3rd glyph). U is roughly centered at x≈240. -->
-    <rect x="208" y="22" width="64" height="9" rx="4.5" ry="4.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-label="NURA wordmark">
+  <title>NURA wordmark, prism macron, dark on light</title>
+  <defs>
+    <linearGradient id="prism-w-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="40%"  stop-color="#3E6CF0"/>
+      <stop offset="75%"  stop-color="#0FA89B"/>
+      <stop offset="100%" stop-color="#B0763A"/>
+    </linearGradient>
+  </defs>
+  <g font-family="'Inter Display','Sohne','Helvetica Neue',Arial,sans-serif" font-weight="600">
+    <text x="360" y="148" text-anchor="middle" font-size="160" letter-spacing="-4" fill="#0A0A0B">NURA</text>
   </g>
+  <rect x="320" y="36" width="84" height="8" rx="4" fill="url(#prism-w-l)"/>
 </svg>

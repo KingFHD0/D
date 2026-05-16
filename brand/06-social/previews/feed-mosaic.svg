@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-label="NURA Instagram 3x3 grid mosaic">
+  <title>Instagram 3x3 grid mosaic, full feed look</title>
+  <defs>
+    <radialGradient id="bg-tile" cx="20%" cy="20%" r="100%">
+      <stop offset="0%"  stop-color="#1A1C26"/>
+      <stop offset="60%" stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#06070A"/>
+    </radialGradient>
+    <linearGradient id="prism-feed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="35%"  stop-color="#3E6CF0"/>
+      <stop offset="70%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1080" fill="#06070A"/>
+
+  <!-- 3x3 grid, 6px gutters -->
+  <g>
+    <!-- Tile 1: Manifesto dark, big number 47 -->
+    <g transform="translate(0,0)">
+      <rect width="356" height="356" fill="url(#bg-tile)"/>
+      <text x="178" y="220" font-family="'Inter Display',system-ui,sans-serif" font-size="180" font-weight="600" fill="#F4F2EE" text-anchor="middle" letter-spacing="-10">47</text>
+      <text x="178" y="270" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#9AA0AB" text-anchor="middle" letter-spacing="2">PROMPT PATTERNS</text>
+      <rect x="20" y="320" width="36" height="3" fill="url(#prism-feed)"/>
+      <text x="64" y="328" font-family="'JetBrains Mono',monospace" font-size="11" fill="#9AA0AB" letter-spacing="1.5">NURA</text>
+    </g>
+
+    <!-- Tile 2: Carousel hook -->
+    <g transform="translate(362,0)">
+      <rect width="356" height="356" fill="url(#bg-tile)"/>
+      <text x="20" y="60" font-family="'JetBrains Mono',monospace" font-size="11" fill="#9AA0AB" letter-spacing="2">FIELD NOTE No. 042</text>
+      <text x="20" y="200" font-family="'Inter Display',system-ui,sans-serif" font-size="50" font-weight="600" fill="#F4F2EE" letter-spacing="-2">Stop tuning</text>
+      <text x="20" y="245" font-family="'Inter Display',system-ui,sans-serif" font-size="50" font-weight="600" fill="#F4F2EE" letter-spacing="-2">prompts.</text>
+      <text x="20" y="290" font-family="'Inter Display',system-ui,sans-serif" font-size="50" font-weight="600" fill="#9AA0AB" letter-spacing="-2">Tune briefs.</text>
+      <rect x="20" y="320" width="36" height="3" fill="url(#prism-feed)"/>
+    </g>
+
+    <!-- Tile 3: Teaser -->
+    <g transform="translate(724,0)">
+      <rect width="356" height="356" fill="url(#bg-tile)"/>
+      <rect x="170" y="40" width="6" height="280" fill="url(#prism-feed)"/>
+      <rect x="170" y="40" width="6" height="280" fill="url(#prism-feed)" opacity="0.5"/>
+      <text x="178" y="346" font-family="'JetBrains Mono',monospace" font-size="11" fill="#F0B27A" text-anchor="middle" letter-spacing="3">07.18.2026</text>
+    </g>
+
+    <!-- Tile 4: Quote light/bone -->
+    <g transform="translate(0,362)">
+      <rect width="356" height="356" fill="#F4F2EE"/>
+      <rect x="20" y="20" width="36" height="3" fill="url(#prism-feed)"/>
+      <text x="20" y="170" font-family="'Inter Display',system-ui,sans-serif" font-size="42" font-weight="600" fill="#0A0A0B" letter-spacing="-1.5">applied</text>
+      <text x="20" y="215" font-family="'Inter Display',system-ui,sans-serif" font-size="42" font-weight="600" fill="#0A0A0B" letter-spacing="-1.5">intelligence,</text>
+      <text x="20" y="260" font-family="'Inter Display',system-ui,sans-serif" font-size="42" font-weight="600" fill="#9AA0AB" letter-spacing="-1.5">taught.</text>
+      <text x="20" y="335" font-family="'JetBrains Mono',monospace" font-size="11" fill="#0A0A0B" letter-spacing="2">NURA</text>
+    </g>
+
+    <!-- Tile 5: Course launch hero -->
+    <g transform="translate(362,362)">
+      <rect width="356" height="356" fill="url(#bg-tile)"/>
+      <text x="20" y="40" font-family="'JetBrains Mono',monospace" font-size="11" fill="#9AA0AB" letter-spacing="2">COHORT 04 / OPEN</text>
+      <!-- mini gateway -->
+      <g transform="translate(108, 70)">
+        <rect x="0" y="0" width="140" height="6" rx="3" fill="#F4F2EE"/>
+        <rect x="0" y="20" width="24" height="200" fill="#F4F2EE"/>
+        <rect x="116" y="20" width="24" height="200" fill="#F4F2EE"/>
+        <polygon points="0,20 24,20 140,220 116,220" fill="url(#prism-feed)"/>
+      </g>
+      <text x="178" y="320" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="600" fill="#F4F2EE" text-anchor="middle" letter-spacing="-0.3">Reserve seat →</text>
+    </g>
+
+    <!-- Tile 6: Tool index card -->
+    <g transform="translate(724,362)">
+      <rect width="356" height="356" fill="#0F1117"/>
+      <rect width="356" height="356" fill="none" stroke="#1A1C26" stroke-width="2"/>
+      <text x="20" y="40" font-family="'JetBrains Mono',monospace" font-size="11" fill="#4FE6D3" letter-spacing="2">TOOL INDEX  /  023</text>
+      <text x="20" y="170" font-family="'Inter Display',system-ui,sans-serif" font-size="44" font-weight="600" fill="#F4F2EE" letter-spacing="-1.5">v0  Studio</text>
+      <text x="20" y="210" font-family="Inter,system-ui,sans-serif" font-size="16" fill="#9AA0AB">Image-to-prompt graph editor.</text>
+      <rect x="20" y="270" width="316" height="50" rx="8" fill="#06070A"/>
+      <text x="34" y="302" font-family="'JetBrains Mono',monospace" font-size="14" fill="#4FE6D3">node:image  →  inspect.style</text>
+    </g>
+
+    <!-- Tile 7: Quote dark -->
+    <g transform="translate(0,724)">
+      <rect width="356" height="356" fill="url(#bg-tile)"/>
+      <text x="20" y="40" font-family="'JetBrains Mono',monospace" font-size="11" fill="#9AA0AB" letter-spacing="2">MARGIN NOTE  No. 18</text>
+      <text x="20" y="180" font-family="'Inter Display',system-ui,sans-serif" font-size="36" font-weight="600" fill="#F4F2EE" letter-spacing="-1">Less noise.</text>
+      <text x="20" y="220" font-family="'Inter Display',system-ui,sans-serif" font-size="36" font-weight="600" fill="#F4F2EE" letter-spacing="-1">More signal.</text>
+      <rect x="20" y="320" width="60" height="3" fill="url(#prism-feed)"/>
+    </g>
+
+    <!-- Tile 8: Statistic -->
+    <g transform="translate(362,724)">
+      <rect width="356" height="356" fill="url(#bg-tile)"/>
+      <text x="178" y="220" font-family="'Inter Display',system-ui,sans-serif" font-size="200" font-weight="600" fill="#F4F2EE" text-anchor="middle" letter-spacing="-12">12</text>
+      <text x="178" y="265" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#9AA0AB" text-anchor="middle" letter-spacing="2">WEEKS</text>
+      <rect x="160" y="290" width="36" height="3" fill="url(#prism-feed)"/>
+    </g>
+
+    <!-- Tile 9: Webinar -->
+    <g transform="translate(724,724)">
+      <rect width="356" height="356" fill="#06070A"/>
+      <circle cx="36" cy="36" r="6" fill="#3E6CF0"/>
+      <text x="56" y="42" font-family="'JetBrains Mono',monospace" font-size="11" fill="#3E6CF0" letter-spacing="2">LIVE  ·  IN 2H</text>
+      <text x="20" y="170" font-family="'Inter Display',system-ui,sans-serif" font-size="36" font-weight="600" fill="#F4F2EE" letter-spacing="-1">Briefs that</text>
+      <text x="20" y="210" font-family="'Inter Display',system-ui,sans-serif" font-size="36" font-weight="600" fill="#F4F2EE" letter-spacing="-1">survive AI.</text>
+      <text x="20" y="270" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#9AA0AB">A 60-minute masterclass.</text>
+      <text x="20" y="335" font-family="'JetBrains Mono',monospace" font-size="11" fill="#9AA0AB" letter-spacing="2">RESERVE  →</text>
+    </g>
+  </g>
+</svg>

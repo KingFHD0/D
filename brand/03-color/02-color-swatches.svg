@@ -1,70 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="NŪRA color swatches">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="NURA color swatches">
+  <title>NURA color swatches, Onyx core with Aurora Prism accents</title>
   <defs>
-    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%"  stop-color="#0A0A0B"/>
-      <stop offset="45%" stop-color="#1A1A1D"/>
-      <stop offset="75%" stop-color="#2B2C32"/>
-      <stop offset="100%" stop-color="#4A4F5A"/>
+    <linearGradient id="prism-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="40%"  stop-color="#3E6CF0"/>
+      <stop offset="75%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
     </linearGradient>
-    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%"  stop-color="#F4F2EE"/>
-      <stop offset="60%" stop-color="#E5E3DF"/>
-      <stop offset="100%" stop-color="#D9C7B0"/>
+    <linearGradient id="prism-square" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="35%"  stop-color="#3E6CF0"/>
+      <stop offset="70%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
     </linearGradient>
-    <linearGradient id="horizon" x1="0.5" y1="0" x2="0.5" y2="1">
-      <stop offset="0%"  stop-color="#0A0A0B"/>
-      <stop offset="50%" stop-color="#1A1A1D"/>
-      <stop offset="100%" stop-color="#7A8FA6"/>
-    </linearGradient>
+    <radialGradient id="onyx-bg" cx="20%" cy="20%" r="100%">
+      <stop offset="0%"   stop-color="#1A1C26"/>
+      <stop offset="60%"  stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#06070A"/>
+    </radialGradient>
   </defs>
+  <rect width="1280" height="720" fill="url(#onyx-bg)"/>
 
-  <rect width="1200" height="600" fill="#FAF9F6"/>
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB" font-size="14" letter-spacing="3">
+    <text x="60" y="80" fill="#F4F2EE" font-size="20">CORE</text>
+  </g>
 
-  <!-- Core row -->
-  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#0A0A0B">
-    <text x="40" y="60" font-size="20" font-weight="500">Core</text>
+  <!-- Core swatches -->
+  <g font-family="Inter,system-ui,sans-serif" font-size="13" fill="#F4F2EE">
+    <g><rect x="60"  y="100" width="160" height="160" rx="12" fill="#06070A" stroke="#1A1C26"/>
+       <text x="60"  y="285" font-weight="500">Void</text>
+       <text x="60"  y="305" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#06070A</text></g>
+    <g><rect x="240" y="100" width="160" height="160" rx="12" fill="#0A0A0B" stroke="#1A1C26"/>
+       <text x="240" y="285" font-weight="500">Onyx</text>
+       <text x="240" y="305" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#0A0A0B</text></g>
+    <g><rect x="420" y="100" width="160" height="160" rx="12" fill="#0F1117"/>
+       <text x="420" y="285" font-weight="500">Slate</text>
+       <text x="420" y="305" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#0F1117</text></g>
+    <g><rect x="600" y="100" width="160" height="160" rx="12" fill="#1A1C26"/>
+       <text x="600" y="285" font-weight="500">Steel</text>
+       <text x="600" y="305" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#1A1C26</text></g>
+    <g><rect x="780" y="100" width="160" height="160" rx="12" fill="#9AA0AB"/>
+       <text x="780" y="285" font-weight="500">Mist</text>
+       <text x="780" y="305" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#9AA0AB</text></g>
+    <g><rect x="960" y="100" width="160" height="160" rx="12" fill="#F4F2EE"/>
+       <text x="960" y="285" font-weight="500">Bone</text>
+       <text x="960" y="305" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#F4F2EE</text></g>
+  </g>
 
-    <rect x="40"  y="80" width="160" height="160" fill="#0A0A0B"/>
-    <text x="40"  y="262">Carbon — #0A0A0B</text>
+  <!-- Prism accents -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#F4F2EE" font-size="20" letter-spacing="3">
+    <text x="60" y="370">PRISM</text>
+  </g>
+  <g font-family="Inter,system-ui,sans-serif" font-size="13" fill="#F4F2EE">
+    <g><rect x="60"  y="390" width="180" height="120" rx="12" fill="#4D2BCC"/>
+       <text x="60"  y="535" font-weight="500">Violet</text>
+       <text x="60"  y="555" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#4D2BCC</text></g>
+    <g><rect x="260" y="390" width="180" height="120" rx="12" fill="#3E6CF0"/>
+       <text x="260" y="535" font-weight="500">Signal</text>
+       <text x="260" y="555" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#3E6CF0</text></g>
+    <g><rect x="460" y="390" width="180" height="120" rx="12" fill="#4FE6D3"/>
+       <text x="460" y="535" font-weight="500">Aqua</text>
+       <text x="460" y="555" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#4FE6D3</text></g>
+    <g><rect x="660" y="390" width="180" height="120" rx="12" fill="#F0B27A"/>
+       <text x="660" y="535" font-weight="500">Solar</text>
+       <text x="660" y="555" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#F0B27A</text></g>
+    <g><rect x="860" y="390" width="180" height="120" rx="12" fill="#B0463A"/>
+       <text x="860" y="535" font-weight="500">Ember</text>
+       <text x="860" y="555" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">#B0463A</text></g>
+    <g><rect x="1060" y="390" width="160" height="120" rx="12" fill="url(#prism-square)"/>
+       <text x="1060" y="535" font-weight="500">Prism</text>
+       <text x="1060" y="555" fill="#9AA0AB" font-family="'JetBrains Mono',monospace">gradient</text></g>
+  </g>
 
-    <rect x="220" y="80" width="160" height="160" fill="#1A1A1D"/>
-    <text x="220" y="262">Graphite — #1A1A1D</text>
-
-    <rect x="400" y="80" width="160" height="160" fill="#2B2C32"/>
-    <text x="400" y="262">Ash — #2B2C32</text>
-
-    <rect x="580" y="80" width="160" height="160" fill="#C9C9CD"/>
-    <text x="580" y="262">Silver — #C9C9CD</text>
-
-    <rect x="760" y="80" width="160" height="160" fill="#E5E3DF"/>
-    <text x="760" y="262">Fog — #E5E3DF</text>
-
-    <rect x="940" y="80" width="160" height="160" fill="#F4F2EE" stroke="#E5E3DF"/>
-    <text x="940" y="262">Bone — #F4F2EE</text>
-
-    <!-- Accent row -->
-    <text x="40" y="320" font-size="20" font-weight="500">Accent</text>
-
-    <rect x="40"  y="340" width="160" height="120" fill="#7A8FA6"/>
-    <text x="40"  y="482">Aurora — #7A8FA6</text>
-
-    <rect x="220" y="340" width="160" height="120" fill="#D9C7B0"/>
-    <text x="220" y="482">Linen — #D9C7B0</text>
-
-    <rect x="400" y="340" width="160" height="120" fill="#A66E3D"/>
-    <text x="400" y="482">Copper — #A66E3D</text>
-
-    <rect x="580" y="340" width="160" height="120" fill="#3E6CF0"/>
-    <text x="580" y="482">Signal — #3E6CF0</text>
-
-    <!-- Gradients -->
-    <rect x="760" y="340" width="160" height="120" fill="url(#aurora)"/>
-    <text x="760" y="482">Aurora gradient</text>
-
-    <rect x="940" y="340" width="160" height="120" fill="url(#linen)"/>
-    <text x="940" y="482">Linen gradient</text>
-
-    <text x="40" y="540" font-size="20" font-weight="500">Horizon gradient</text>
-    <rect x="220" y="510" width="880" height="60" fill="url(#horizon)"/>
+  <!-- Prism bar -->
+  <rect x="60" y="600" width="1160" height="14" rx="7" fill="url(#prism-bar)"/>
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB" font-size="13" letter-spacing="3">
+    <text x="60"   y="640">VIOLET</text>
+    <text x="430"  y="640">SIGNAL</text>
+    <text x="780"  y="640">AQUA</text>
+    <text x="1130" y="640" text-anchor="end">SOLAR</text>
   </g>
 </svg>

@@ -1,33 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="NURA Reel Cover Preview">
-  <title>Reel cover — Hook format, Carbon surface</title>
-  <rect width="1080" height="1920" fill="#0A0A0B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="NURA Reel Cover">
+  <title>Reel cover, single big word with prism slash</title>
+  <defs>
+    <radialGradient id="onyx-bg-r" cx="20%" cy="15%" r="100%">
+      <stop offset="0%"   stop-color="#1A1C26"/>
+      <stop offset="55%"  stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#06070A"/>
+    </radialGradient>
+    <linearGradient id="prism-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="35%"  stop-color="#3E6CF0"/>
+      <stop offset="70%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#onyx-bg-r)"/>
 
-  <!-- Series label -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
-    <text x="80" y="290" font-size="18" letter-spacing="1.5" font-weight="500">WORKFLOW CUT  ·  012</text>
+  <!-- Top safe row -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB">
+    <text x="80" y="290" font-size="22" letter-spacing="4" font-weight="500">WORKFLOW CUT  /  012</text>
+    <text x="1000" y="290" font-size="22" letter-spacing="4" font-weight="500" text-anchor="end">02:48</text>
+  </g>
+  <rect x="80" y="310" width="920" height="1" fill="#FFFFFF" fill-opacity="0.15"/>
+
+  <!-- Step pill -->
+  <rect x="80" y="380" width="280" height="56" rx="28" fill="#0F1117" stroke="url(#prism-r)" stroke-width="1.5"/>
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#4FE6D3">
+    <text x="220" y="416" font-size="20" letter-spacing="3" font-weight="500" text-anchor="middle">PROMPT  ·  REASONING</text>
   </g>
 
-  <!-- Hook word, single-word centered -->
-  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="300" text-anchor="middle">
-    <text x="540" y="980" font-size="180" letter-spacing="-4">brief.</text>
+  <!-- Diagonal prism slash behind word -->
+  <g transform="translate(540, 980) rotate(-12)">
+    <rect x="-560" y="-12" width="1120" height="20" fill="url(#prism-r)" opacity="0.18"/>
   </g>
 
-  <!-- Sub-line -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD" text-anchor="middle">
-    <text x="540" y="1060" font-size="32" font-weight="400">not prompt.</text>
+  <!-- Big single word -->
+  <g font-family="'Inter Display','Sohne',system-ui,sans-serif" font-weight="600" text-anchor="middle">
+    <text x="540" y="1010" font-size="240" fill="#F4F2EE" letter-spacing="-12">brief.</text>
   </g>
 
-  <!-- Lower caption -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#8A8A90" text-anchor="middle">
-    <text x="540" y="1500" font-size="22" font-weight="400">Three minutes on what changes</text>
-    <text x="540" y="1532" font-size="22" font-weight="400">when you stop optimizing prompts.</text>
+  <!-- Sub line -->
+  <g font-family="'Inter Display','Sohne',system-ui,sans-serif" font-weight="500" text-anchor="middle">
+    <text x="540" y="1110" font-size="56" fill="#9AA0AB" letter-spacing="-1.5">not prompt.</text>
   </g>
 
-  <!-- Monogram bottom-left -->
-  <g transform="translate(80, 1560)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
-    <text x="0" y="55" font-size="60">N</text>
-    <rect x="6" y="0" width="36" height="5" rx="2.5"/>
+  <!-- Caption -->
+  <g font-family="Inter,system-ui,sans-serif" fill="#9AA0AB" text-anchor="middle">
+    <text x="540" y="1380" font-size="24" font-weight="400">Three minutes on what changes</text>
+    <text x="540" y="1416" font-size="24" font-weight="400">when you stop optimizing prompts.</text>
   </g>
 
-  <text x="1000" y="1610" font-family="Inter, system-ui, sans-serif" font-size="16" letter-spacing="1.4" font-weight="500" fill="#C9C9CD" text-anchor="end">NURA  ·  STUDIO</text>
+  <!-- Bottom row -->
+  <rect x="80" y="1620" width="920" height="1" fill="#FFFFFF" fill-opacity="0.15"/>
+  <g transform="translate(80, 1660)">
+    <rect x="0"  y="6" width="46" height="4" rx="2" fill="#F4F2EE"/>
+    <rect x="0"  y="16" width="10" height="58" fill="#F4F2EE"/>
+    <rect x="36" y="16" width="10" height="58" fill="#F4F2EE"/>
+    <polygon points="0,16 10,16 46,74 36,74" fill="url(#prism-r)"/>
+  </g>
+  <g font-family="Inter,system-ui,sans-serif" fill="#F4F2EE">
+    <text x="158" y="1700" font-size="26" font-weight="600" letter-spacing="-0.4">NURA</text>
+    <text x="158" y="1728" font-size="16" font-weight="400" fill="#9AA0AB" letter-spacing="2">APPLIED INTELLIGENCE</text>
+  </g>
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB" text-anchor="end">
+    <text x="1000" y="1710" font-size="16" letter-spacing="2">PLAY  ▸</text>
+  </g>
 </svg>

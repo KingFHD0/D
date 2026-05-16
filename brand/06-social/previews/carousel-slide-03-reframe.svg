@@ -1,38 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="NURA Carousel Slide 03 - Reframe">
-  <title>Carousel slide 03 — the brand's signature mode-flip beat</title>
-  <rect width="1080" height="1350" fill="#0A0A0B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="NURA Carousel Slide 03 Reframe">
+  <title>Carousel slide 03, the reframe with prism transition</title>
+  <defs>
+    <radialGradient id="onyx-bg-c" cx="80%" cy="20%" r="100%">
+      <stop offset="0%"   stop-color="#1A1C26"/>
+      <stop offset="55%"  stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#06070A"/>
+    </radialGradient>
+    <linearGradient id="prism-c" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#4D2BCC"/>
+      <stop offset="40%"  stop-color="#3E6CF0"/>
+      <stop offset="75%"  stop-color="#4FE6D3"/>
+      <stop offset="100%" stop-color="#F0B27A"/>
+    </linearGradient>
+    <linearGradient id="card-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#4D2BCC" stop-opacity="0.4"/>
+      <stop offset="50%"  stop-color="#3E6CF0" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#4FE6D3" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
 
-  <!-- Series label + counter -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
-    <text x="88" y="120" font-size="18" letter-spacing="1.5" font-weight="500">FIELD NOTES  No. 042</text>
-    <text x="992" y="120" font-size="16" text-anchor="end" fill="#8A8A90" font-family="'JetBrains Mono', monospace">03 / 08</text>
+  <rect width="1080" height="1350" fill="url(#onyx-bg-c)"/>
+
+  <!-- Header -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB">
+    <text x="80" y="120" font-size="20" letter-spacing="3" font-weight="500">FIELD NOTE  No. 042</text>
+    <text x="1000" y="120" font-size="20" letter-spacing="3" font-weight="500" text-anchor="end">03 / 08</text>
+  </g>
+  <rect x="80" y="148" width="920" height="1" fill="#FFFFFF" fill-opacity="0.12"/>
+
+  <!-- Step indicator -->
+  <g font-family="'JetBrains Mono','SF Mono',monospace">
+    <text x="80" y="220" font-size="16" letter-spacing="3" fill="#F0B27A" font-weight="500">STEP 03  ·  THE REFRAME</text>
   </g>
 
-  <!-- Horizon symbol top center -->
-  <rect x="492" y="220" width="96" height="4" rx="2" fill="#7A8FA6"/>
+  <!-- Hairline progress -->
+  <g>
+    <rect x="80" y="240" width="920" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.08"/>
+    <rect x="80" y="240" width="345" height="3" rx="1.5" fill="url(#prism-c)"/>
+  </g>
 
   <!-- Display headline -->
-  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="500">
-    <text x="88" y="600" font-size="64" letter-spacing="-1.5">Try this instead:</text>
+  <g font-family="'Inter Display','Sohne',system-ui,sans-serif" font-weight="600" fill="#F4F2EE">
+    <text x="80" y="430" font-size="100" letter-spacing="-4">Try this</text>
+    <text x="80" y="540" font-size="100" letter-spacing="-4">instead.</text>
   </g>
 
-  <!-- Body -->
-  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD">
-    <text x="88" y="700" font-size="26" font-weight="400">Stop tuning prompts. Tune briefs.</text>
-    <text x="88" y="744" font-size="26" font-weight="400">A prompt is one delivery of a brief.</text>
-    <text x="88" y="788" font-size="26" font-weight="400">Most failures live one level higher.</text>
+  <!-- Card / block panel showing the reframe -->
+  <g>
+    <rect x="80" y="620" width="920" height="380" rx="20" fill="#0F1117" stroke="url(#card-stroke)" stroke-width="1"/>
+    <!-- Mini prism marker top-left of card -->
+    <rect x="120" y="660" width="48" height="4" rx="2" fill="url(#prism-c)"/>
+    <g font-family="Inter,system-ui,sans-serif" fill="#F4F2EE">
+      <text x="120" y="730" font-size="24" font-weight="600">A prompt is one delivery of a brief.</text>
+    </g>
+    <g font-family="Inter,system-ui,sans-serif" fill="#9AA0AB">
+      <text x="120" y="780" font-size="20" font-weight="400">Most failures live one level higher,</text>
+      <text x="120" y="810" font-size="20" font-weight="400">in how the work was specified before</text>
+      <text x="120" y="840" font-size="20" font-weight="400">it ever reached the model.</text>
+    </g>
+    <!-- Code snippet -->
+    <rect x="120" y="880" width="840" height="80" rx="10" fill="#06070A"/>
+    <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#4FE6D3" font-size="18">
+      <text x="140" y="920">brief.audience    :  senior brand designers</text>
+      <text x="140" y="948">brief.constraint  :  one screen, no scroll</text>
+    </g>
   </g>
 
-  <!-- Footnote -->
-  <g font-family="'JetBrains Mono', monospace" fill="#8A8A90">
-    <text x="88" y="1100" font-size="16">// continued on slide 04 — the method</text>
+  <!-- Footer -->
+  <rect x="80" y="1180" width="920" height="1" fill="#FFFFFF" fill-opacity="0.12"/>
+  <g transform="translate(80, 1220)">
+    <rect x="0"  y="6" width="38" height="3" rx="1.5" fill="#F4F2EE"/>
+    <rect x="0"  y="14" width="8" height="48" fill="#F4F2EE"/>
+    <rect x="30" y="14" width="8" height="48" fill="#F4F2EE"/>
+    <polygon points="0,14 8,14 38,62 30,62" fill="url(#prism-c)"/>
   </g>
-
-  <!-- Monogram -->
-  <g transform="translate(88, 1180)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
-    <text x="0" y="55" font-size="60">N</text>
-    <rect x="6" y="0" width="36" height="5" rx="2.5"/>
+  <g font-family="Inter,system-ui,sans-serif" fill="#F4F2EE">
+    <text x="140" y="1265" font-size="22" font-weight="600" letter-spacing="-0.3">NURA</text>
+    <text x="140" y="1290" font-size="14" font-weight="400" fill="#9AA0AB" letter-spacing="2">FIELD NOTES</text>
   </g>
-
-  <text x="992" y="1230" font-family="Inter, system-ui, sans-serif" font-size="16" letter-spacing="1.4" font-weight="500" fill="#C9C9CD" text-anchor="end">NURA  ·  FIELD NOTES</text>
+  <g font-family="'JetBrains Mono','SF Mono',monospace" fill="#9AA0AB" text-anchor="end">
+    <text x="1000" y="1275" font-size="14" letter-spacing="2">SWIPE  →</text>
+    <text x="1000" y="1300" font-size="14" letter-spacing="2">METHOD ON 04</text>
+  </g>
 </svg>
