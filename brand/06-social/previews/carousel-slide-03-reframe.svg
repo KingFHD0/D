@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="NURA Carousel Slide 03 - Reframe">
+  <title>Carousel slide 03 — the brand's signature mode-flip beat</title>
+  <rect width="1080" height="1350" fill="#0A0A0B"/>
+
+  <!-- Series label + counter -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
+    <text x="88" y="120" font-size="18" letter-spacing="1.5" font-weight="500">FIELD NOTES  No. 042</text>
+    <text x="992" y="120" font-size="16" text-anchor="end" fill="#8A8A90" font-family="'JetBrains Mono', monospace">03 / 08</text>
+  </g>
+
+  <!-- Horizon symbol top center -->
+  <rect x="492" y="220" width="96" height="4" rx="2" fill="#7A8FA6"/>
+
+  <!-- Display headline -->
+  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="500">
+    <text x="88" y="600" font-size="64" letter-spacing="-1.5">Try this instead:</text>
+  </g>
+
+  <!-- Body -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD">
+    <text x="88" y="700" font-size="26" font-weight="400">Stop tuning prompts. Tune briefs.</text>
+    <text x="88" y="744" font-size="26" font-weight="400">A prompt is one delivery of a brief.</text>
+    <text x="88" y="788" font-size="26" font-weight="400">Most failures live one level higher.</text>
+  </g>
+
+  <!-- Footnote -->
+  <g font-family="'JetBrains Mono', monospace" fill="#8A8A90">
+    <text x="88" y="1100" font-size="16">// continued on slide 04 — the method</text>
+  </g>
+
+  <!-- Monogram -->
+  <g transform="translate(88, 1180)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
+    <text x="0" y="55" font-size="60">N</text>
+    <rect x="6" y="0" width="36" height="5" rx="2.5"/>
+  </g>
+
+  <text x="992" y="1230" font-family="Inter, system-ui, sans-serif" font-size="16" letter-spacing="1.4" font-weight="500" fill="#C9C9CD" text-anchor="end">NURA  ·  FIELD NOTES</text>
+</svg>

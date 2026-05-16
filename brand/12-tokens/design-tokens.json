@@ -1,0 +1,154 @@
+{
+  "_description": "NURA design tokens. W3C-style. Single source of truth for Figma variables and engineering theme.",
+  "_version": "1.0.0",
+
+  "color": {
+    "brand": {
+      "carbon":   { "type": "color", "value": "#0A0A0B" },
+      "graphite": { "type": "color", "value": "#1A1A1D" },
+      "ash":      { "type": "color", "value": "#2B2C32" },
+      "silver":   { "type": "color", "value": "#C9C9CD" },
+      "fog":      { "type": "color", "value": "#E5E3DF" },
+      "bone":     { "type": "color", "value": "#F4F2EE" },
+      "ivory":    { "type": "color", "value": "#FAF9F6" }
+    },
+    "accent": {
+      "aurora": { "type": "color", "value": "#7A8FA6" },
+      "linen":  { "type": "color", "value": "#D9C7B0" },
+      "copper": { "type": "color", "value": "#A66E3D" },
+      "signal": { "type": "color", "value": "#3E6CF0" },
+      "error":  { "type": "color", "value": "#B0463A" }
+    },
+    "semantic": {
+      "light": {
+        "surface":            { "type": "color", "value": "{color.brand.bone}" },
+        "surfaceCard":        { "type": "color", "value": "{color.brand.ivory}" },
+        "surfaceElevated":    { "type": "color", "value": "#FFFFFF" },
+        "textPrimary":        { "type": "color", "value": "{color.brand.carbon}" },
+        "textSecondary":      { "type": "color", "value": "#3F3F45" },
+        "textTertiary":       { "type": "color", "value": "{color.brand.silver}" },
+        "borderSubtle":       { "type": "color", "value": "{color.brand.fog}" },
+        "borderStrong":       { "type": "color", "value": "{color.brand.silver}" },
+        "interactivePrimary": { "type": "color", "value": "{color.brand.carbon}" },
+        "focus":              { "type": "color", "value": "{color.accent.signal}" }
+      },
+      "dark": {
+        "surface":            { "type": "color", "value": "{color.brand.carbon}" },
+        "surfaceCard":        { "type": "color", "value": "{color.brand.graphite}" },
+        "surfaceElevated":    { "type": "color", "value": "{color.brand.ash}" },
+        "textPrimary":        { "type": "color", "value": "{color.brand.bone}" },
+        "textSecondary":      { "type": "color", "value": "{color.brand.silver}" },
+        "textTertiary":       { "type": "color", "value": "#8A8A90" },
+        "borderSubtle":       { "type": "color", "value": "{color.brand.ash}" },
+        "borderStrong":       { "type": "color", "value": "#3F3F45" },
+        "interactivePrimary": { "type": "color", "value": "{color.brand.bone}" },
+        "focus":              { "type": "color", "value": "{color.accent.signal}" }
+      }
+    },
+    "gradient": {
+      "aurora":  { "type": "gradient", "value": "linear-gradient(135deg, #0A0A0B 0%, #1A1A1D 45%, #2B2C32 75%, #4A4F5A 100%)" },
+      "linen":   { "type": "gradient", "value": "linear-gradient(160deg, #F4F2EE 0%, #E5E3DF 60%, #D9C7B0 100%)" },
+      "horizon": { "type": "gradient", "value": "linear-gradient(180deg, #0A0A0B 0%, #1A1A1D 50%, #7A8FA6 100%)" }
+    }
+  },
+
+  "spacing": {
+    "0":   { "type": "dimension", "value": "0px" },
+    "4":   { "type": "dimension", "value": "4px" },
+    "8":   { "type": "dimension", "value": "8px" },
+    "12":  { "type": "dimension", "value": "12px" },
+    "16":  { "type": "dimension", "value": "16px" },
+    "24":  { "type": "dimension", "value": "24px" },
+    "32":  { "type": "dimension", "value": "32px" },
+    "48":  { "type": "dimension", "value": "48px" },
+    "64":  { "type": "dimension", "value": "64px" },
+    "96":  { "type": "dimension", "value": "96px" },
+    "128": { "type": "dimension", "value": "128px" }
+  },
+
+  "radius": {
+    "none": { "type": "dimension", "value": "0px" },
+    "sm":   { "type": "dimension", "value": "8px" },
+    "md":   { "type": "dimension", "value": "12px" },
+    "lg":   { "type": "dimension", "value": "16px" },
+    "xl":   { "type": "dimension", "value": "24px" },
+    "pill": { "type": "dimension", "value": "999px" }
+  },
+
+  "fontFamily": {
+    "display": { "type": "fontFamily", "value": ["Sohne", "Inter Display", "system-ui", "sans-serif"] },
+    "body":    { "type": "fontFamily", "value": ["Inter", "system-ui", "-apple-system", "sans-serif"] },
+    "mono":    { "type": "fontFamily", "value": ["JetBrains Mono", "ui-monospace", "monospace"] },
+    "arabic":  { "type": "fontFamily", "value": ["29LT Bukra", "IBM Plex Sans Arabic", "Noto Naskh Arabic", "serif"] }
+  },
+
+  "fontWeight": {
+    "light":   { "type": "fontWeight", "value": 300 },
+    "regular": { "type": "fontWeight", "value": 400 },
+    "medium":  { "type": "fontWeight", "value": 500 }
+  },
+
+  "fontSize": {
+    "label":      { "type": "dimension", "value": "12px" },
+    "bodyS":      { "type": "dimension", "value": "14px" },
+    "bodyM":      { "type": "dimension", "value": "16px" },
+    "bodyL":      { "type": "dimension", "value": "18px" },
+    "headingS":   { "type": "dimension", "value": "20px" },
+    "headingM":   { "type": "dimension", "value": "24px" },
+    "headingL":   { "type": "dimension", "value": "32px" },
+    "displayM":   { "type": "dimension", "value": "44px" },
+    "displayL":   { "type": "dimension", "value": "56px" },
+    "displayXl":  { "type": "dimension", "value": "72px" },
+    "display2xl": { "type": "dimension", "value": "96px" }
+  },
+
+  "lineHeight": {
+    "display": { "type": "number", "value": 1.0 },
+    "heading": { "type": "number", "value": 1.2 },
+    "body":    { "type": "number", "value": 1.6 }
+  },
+
+  "letterSpacing": {
+    "displayTight": { "type": "string", "value": "-0.025em" },
+    "headingTight": { "type": "string", "value": "-0.005em" },
+    "body":         { "type": "string", "value": "0em" },
+    "labelLoose":   { "type": "string", "value": "0.08em" },
+    "wordmark":     { "type": "string", "value": "0.04em" }
+  },
+
+  "shadow": {
+    "none":    { "type": "shadow", "value": "none" },
+    "subtle":  { "type": "shadow", "value": "0 1px 2px rgba(10,10,11,0.04)" },
+    "card":    { "type": "shadow", "value": "0 8px 24px rgba(10,10,11,0.06)" },
+    "modal":   { "type": "shadow", "value": "0 24px 64px rgba(10,10,11,0.12)" }
+  },
+
+  "motion": {
+    "duration": {
+      "instant":  { "type": "duration", "value": "0ms" },
+      "micro":    { "type": "duration", "value": "80ms" },
+      "fast":     { "type": "duration", "value": "160ms" },
+      "default":  { "type": "duration", "value": "240ms" },
+      "slow":     { "type": "duration", "value": "360ms" },
+      "reveal":   { "type": "duration", "value": "480ms" },
+      "ident":    { "type": "duration", "value": "600ms" },
+      "keynote":  { "type": "duration", "value": "1000ms" }
+    },
+    "easing": {
+      "soft":    { "type": "cubicBezier", "value": [0.2, 0.0, 0.0, 1.0] },
+      "precise": { "type": "cubicBezier", "value": [0.4, 0.0, 0.2, 1.0] },
+      "ident":   { "type": "cubicBezier", "value": [0.6, 0.0, 0.2, 1.0] }
+    }
+  },
+
+  "social": {
+    "canvas": {
+      "instagramPortrait": { "type": "size", "value": { "w": 1080, "h": 1350 } },
+      "instagramSquare":   { "type": "size", "value": { "w": 1080, "h": 1080 } },
+      "story":             { "type": "size", "value": { "w": 1080, "h": 1920 } },
+      "reel":              { "type": "size", "value": { "w": 1080, "h": 1920 } },
+      "youtubeThumb":      { "type": "size", "value": { "w": 1280, "h": 720 } },
+      "openGraph":         { "type": "size", "value": { "w": 1200, "h": 630 } }
+    }
+  }
+}

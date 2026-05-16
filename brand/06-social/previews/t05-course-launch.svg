@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="NURA T-05 Course Launch Preview">
+  <title>T-05 Course Launch — Aurora gradient surface</title>
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"  stop-color="#0A0A0B"/>
+      <stop offset="45%" stop-color="#1A1A1D"/>
+      <stop offset="75%" stop-color="#2B2C32"/>
+      <stop offset="100%" stop-color="#4A4F5A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#aurora)"/>
+
+  <!-- Series label, top -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
+    <text x="88" y="140" font-size="18" letter-spacing="1.5" font-weight="500">INTAKE OPEN  ·  COHORT 04</text>
+  </g>
+
+  <!-- Hairline divider under label -->
+  <rect x="88" y="160" width="120" height="1" fill="#C9C9CD" opacity="0.4"/>
+
+  <!-- Display title -->
+  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="300">
+    <text x="88" y="650" font-size="124" letter-spacing="-2.5">applied</text>
+    <text x="88" y="780" font-size="124" letter-spacing="-2.5">intelligence,</text>
+    <text x="88" y="910" font-size="124" letter-spacing="-2.5" fill="#C9C9CD">taught precisely.</text>
+  </g>
+
+  <!-- Body brief -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD">
+    <text x="88" y="1030" font-size="22" font-weight="400">Twelve weeks. One discipline.</text>
+    <text x="88" y="1062" font-size="22" font-weight="400">Prompt. Workflow. Design.</text>
+    <text x="88" y="1094" font-size="18" fill="#8A8A90">Begins July 18, 2026 — limited to 80 places.</text>
+  </g>
+
+  <!-- CTA -->
+  <g font-family="'Inter Display', system-ui, sans-serif" fill="#F4F2EE">
+    <text x="88" y="1245" font-size="26" font-weight="500">Reserve seat</text>
+    <text x="245" y="1245" font-size="26" font-weight="500" fill="#7A8FA6">→</text>
+  </g>
+
+  <!-- Monogram bottom-right -->
+  <g transform="translate(940, 1180)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
+    <text x="0" y="55" font-size="60">N</text>
+    <rect x="6" y="0" width="36" height="5" rx="2.5"/>
+  </g>
+</svg>

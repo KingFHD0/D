@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="NURA Reel Cover Preview">
+  <title>Reel cover — Hook format, Carbon surface</title>
+  <rect width="1080" height="1920" fill="#0A0A0B"/>
+
+  <!-- Series label -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
+    <text x="80" y="290" font-size="18" letter-spacing="1.5" font-weight="500">WORKFLOW CUT  ·  012</text>
+  </g>
+
+  <!-- Hook word, single-word centered -->
+  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="300" text-anchor="middle">
+    <text x="540" y="980" font-size="180" letter-spacing="-4">brief.</text>
+  </g>
+
+  <!-- Sub-line -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD" text-anchor="middle">
+    <text x="540" y="1060" font-size="32" font-weight="400">not prompt.</text>
+  </g>
+
+  <!-- Lower caption -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#8A8A90" text-anchor="middle">
+    <text x="540" y="1500" font-size="22" font-weight="400">Three minutes on what changes</text>
+    <text x="540" y="1532" font-size="22" font-weight="400">when you stop optimizing prompts.</text>
+  </g>
+
+  <!-- Monogram bottom-left -->
+  <g transform="translate(80, 1560)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
+    <text x="0" y="55" font-size="60">N</text>
+    <rect x="6" y="0" width="36" height="5" rx="2.5"/>
+  </g>
+
+  <text x="1000" y="1610" font-family="Inter, system-ui, sans-serif" font-size="16" letter-spacing="1.4" font-weight="500" fill="#C9C9CD" text-anchor="end">NURA  ·  STUDIO</text>
+</svg>

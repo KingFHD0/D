@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" role="img" aria-label="NŪRA lockup horizontal">
+  <title>NŪRA — monogram + wordmark horizontal lockup</title>
+  <g fill="#0A0A0B" font-family="'Inter Display','Söhne','Helvetica Neue',Arial,sans-serif" font-weight="500">
+    <!-- Monogram block, 160 wide -->
+    <text x="80" y="120" text-anchor="middle" font-size="118">N</text>
+    <rect x="38" y="24" width="84" height="9" rx="4.5"/>
+    <!-- Wordmark block -->
+    <text x="460" y="120" text-anchor="middle" font-size="120" letter-spacing="4.8">NURA</text>
+    <rect x="428" y="24" width="64" height="9" rx="4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="NURA YouTube Thumbnail Preview">
+  <title>YouTube thumbnail — single-word headline format</title>
+  <rect width="1280" height="720" fill="#0A0A0B"/>
+
+  <!-- Subtle vignette using radial mask via two rects -->
+  <defs>
+    <radialGradient id="vig" cx="35%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#1A1A1D"/>
+      <stop offset="100%" stop-color="#0A0A0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#vig)"/>
+
+  <!-- Series label -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#F4F2EE">
+    <text x="80" y="100" font-size="18" letter-spacing="1.5" font-weight="500">FIELD NOTES  No. 042  ·  PROMPT CRAFT</text>
+  </g>
+
+  <!-- Big single-word headline -->
+  <g font-family="'Inter Display','Sohne', system-ui, sans-serif" fill="#F4F2EE" font-weight="300">
+    <text x="80" y="380" font-size="240" letter-spacing="-6">brief.</text>
+  </g>
+
+  <!-- Sub-line -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#C9C9CD">
+    <text x="80" y="450" font-size="28" font-weight="400">why prompt engineering fails one level above the prompt.</text>
+  </g>
+
+  <!-- Hairline -->
+  <rect x="80" y="520" width="120" height="1" fill="#3F3F45"/>
+
+  <!-- Monogram + brand -->
+  <g transform="translate(80, 580)" fill="#F4F2EE" font-family="'Inter Display', system-ui, sans-serif" font-weight="500">
+    <text x="0" y="50" font-size="56">N</text>
+    <rect x="5" y="0" width="34" height="4.5" rx="2.25"/>
+  </g>
+  <text x="1200" y="640" font-family="Inter, system-ui, sans-serif" font-size="18" letter-spacing="1.4" font-weight="500" fill="#C9C9CD" text-anchor="end">NURA  ·  ACADEMY</text>
+</svg>

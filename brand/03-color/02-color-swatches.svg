@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="NŪRA color swatches">
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"  stop-color="#0A0A0B"/>
+      <stop offset="45%" stop-color="#1A1A1D"/>
+      <stop offset="75%" stop-color="#2B2C32"/>
+      <stop offset="100%" stop-color="#4A4F5A"/>
+    </linearGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"  stop-color="#F4F2EE"/>
+      <stop offset="60%" stop-color="#E5E3DF"/>
+      <stop offset="100%" stop-color="#D9C7B0"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%"  stop-color="#0A0A0B"/>
+      <stop offset="50%" stop-color="#1A1A1D"/>
+      <stop offset="100%" stop-color="#7A8FA6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="#FAF9F6"/>
+
+  <!-- Core row -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#0A0A0B">
+    <text x="40" y="60" font-size="20" font-weight="500">Core</text>
+
+    <rect x="40"  y="80" width="160" height="160" fill="#0A0A0B"/>
+    <text x="40"  y="262">Carbon — #0A0A0B</text>
+
+    <rect x="220" y="80" width="160" height="160" fill="#1A1A1D"/>
+    <text x="220" y="262">Graphite — #1A1A1D</text>
+
+    <rect x="400" y="80" width="160" height="160" fill="#2B2C32"/>
+    <text x="400" y="262">Ash — #2B2C32</text>
+
+    <rect x="580" y="80" width="160" height="160" fill="#C9C9CD"/>
+    <text x="580" y="262">Silver — #C9C9CD</text>
+
+    <rect x="760" y="80" width="160" height="160" fill="#E5E3DF"/>
+    <text x="760" y="262">Fog — #E5E3DF</text>
+
+    <rect x="940" y="80" width="160" height="160" fill="#F4F2EE" stroke="#E5E3DF"/>
+    <text x="940" y="262">Bone — #F4F2EE</text>
+
+    <!-- Accent row -->
+    <text x="40" y="320" font-size="20" font-weight="500">Accent</text>
+
+    <rect x="40"  y="340" width="160" height="120" fill="#7A8FA6"/>
+    <text x="40"  y="482">Aurora — #7A8FA6</text>
+
+    <rect x="220" y="340" width="160" height="120" fill="#D9C7B0"/>
+    <text x="220" y="482">Linen — #D9C7B0</text>
+
+    <rect x="400" y="340" width="160" height="120" fill="#A66E3D"/>
+    <text x="400" y="482">Copper — #A66E3D</text>
+
+    <rect x="580" y="340" width="160" height="120" fill="#3E6CF0"/>
+    <text x="580" y="482">Signal — #3E6CF0</text>
+
+    <!-- Gradients -->
+    <rect x="760" y="340" width="160" height="120" fill="url(#aurora)"/>
+    <text x="760" y="482">Aurora gradient</text>
+
+    <rect x="940" y="340" width="160" height="120" fill="url(#linen)"/>
+    <text x="940" y="482">Linen gradient</text>
+
+    <text x="40" y="540" font-size="20" font-weight="500">Horizon gradient</text>
+    <rect x="220" y="510" width="880" height="60" fill="url(#horizon)"/>
+  </g>
+</svg>
